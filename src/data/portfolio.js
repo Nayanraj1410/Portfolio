@@ -15,7 +15,7 @@ export const profile = {
   email: "nayanraj200506@gmail.com",
   github: "https://github.com/Nayanraj1410",
   linkedin: "https://www.linkedin.com/in/nayan-raj-14d10",
-  resume: "/resume.pdf",
+  resume: "/public/resume.pdf",
 };
 
 export const about = {
