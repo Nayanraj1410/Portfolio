@@ -218,7 +218,7 @@ export default function Hero() {
             </motion.div>
             <div className="mt-5">
               <MetaCell label="Degree" delay={1.05}>{profile.status.degree}</MetaCell>
-              <MetaCell label="Status" delay={1.12}>{profile.status.semester} · SGPA {profile.status.sgpa}</MetaCell>
+              <MetaCell label="Status" delay={1.12}>{profile.status.semester} · CGPA {profile.status.cgpa}</MetaCell>
               <MetaCell label="Graduation" delay={1.19}>{profile.status.year}</MetaCell>
               <MetaCell label="Currently Exploring" delay={1.26}>
                 <span className="text-accent">{profile.exploring}</span>
