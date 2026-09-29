@@ -8,7 +8,7 @@ export const profile = {
   status: {
     degree: "BCA",
     semester: "5th Semester",
-    cgpa: "8.44",
+    cgpa: "8.15",
     year: "2027",
   },
   exploring: "Cloud & Agentic AI",
@@ -27,7 +27,7 @@ export const about = {
   facts: [
     { label: "Degree", value: "BCA" },
     { label: "Semester", value: "5th Semester" },
-    { label: "CGPA", value: "8.44" },
+    { label: "CGPA", value: "8.15" },
     { label: "Graduation", value: "2027" },
     { label: "Location", value: "Hazaribagh, Jharkhand" },
     { label: "Exploring", value: "Cloud & Agentic AI" },
