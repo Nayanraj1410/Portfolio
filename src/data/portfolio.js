@@ -143,8 +143,29 @@ export const projects = {
       { cursor: true },
     ],
   },
+  tertiary: {
+    number: "03",
+    title: "AgentUPI Vault",
+    oneLiner:
+      "A simulated UPI vault that lets AI agents spend money within owner-defined limits. 1st Prize, Google Cloud × SGSU Hackathon.",
+    details:
+      "FastAPI backend where a deterministic policy engine settles, holds for approval or blocks each agent payment. Money is stored in integer paise and moved in atomic Firestore transactions, with idempotency keys against double charges and an HMAC hash-chained, tamper-evident audit log. Agents connect over REST or MCP, and the owner monitors activity on a realtime React dashboard.",
+    tech: ["Python", "FastAPI", "Firestore", "Cloud Run", "Firebase Auth", "React", "MCP"],
+    github: "https://github.com/17NitinRaj06/AgentPay",
+    terminal: [
+      { prompt: true, text: "agent.pay  amount:₹250" },
+      { text: "decision: SETTLED   →   ledger + audit written" },
+      { text: "" },
+      { prompt: true, text: "agent.pay  amount:₹400" },
+      { text: "decision: PENDING_APPROVAL   →   funds held" },
+      { text: "" },
+      { prompt: true, text: "agent.pay  amount:₹900" },
+      { text: "decision: BLOCKED   →   EXCEEDS_MAX_PER_TXN" },
+      { text: "" },
+      { cursor: true },
+    ],
+  },
 };
-
 export const achievements = {
   index: "04",
   title: "Achievements",
@@ -153,8 +174,9 @@ export const achievements = {
   timeline: [
     { year: "2025", label: "3rd Prize — AI Crop Advisory System" },
     { year: "2025", label: "College-level Debate Winner" },
-    { year: "2025–26", label: "Kabaddi Champion — consecutive years" },
+    { year: "2024–27", label: "Kabaddi Champion" },
     { year: "2026", label: "Badminton Winner" },
+    { year: "2026", label: "1st Prize, Digital Campus 2.0 Hackathon (Google Cloud × SGSU), 2026" },
   ],
   note: "Core Committee Member — College",
 };
