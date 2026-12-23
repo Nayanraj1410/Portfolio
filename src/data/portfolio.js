@@ -87,7 +87,7 @@ export const projects = {
   index: "03",
   title: "Projects",
   intro:
-    "Two very different systems. One routes pixels through a neural net and weather data into farming advice. The other routes passengers through a booking flow using nothing but POSIX shell and text files.",
+    "Two very different systems. One turns soil images and weather data into farming advice. The other lets AI agents make payments within strict, owner-defined limits.",
   featured: {
     number: "01",
     tag: "Featured Project",
@@ -124,28 +124,7 @@ export const projects = {
   },
   secondary: {
     number: "02",
-    title: "Bus Ticket Booking System",
-    oneLiner:
-      "Developed a modular shell-script based Bus Ticket Booking System with automated fare, seat management, and text-file data storage.",
-    details:
-      "POSIX shell-script system replacing manual booking with a menu-driven workflow — add/search buses, book tickets with auto fare/seat calculation, payments, cancellations. Data stored in linked .txt files. Modular 4-script design with an ER model.",
-    tech: ["POSIX Shell", "Text Files", "CLI", "ER Modeling"],
-    github: "https://github.com/Nayanraj1410/BUS-TICKET-BOOKING-SYSTEM",
-    terminal: [
-      { prompt: true, text: "./busbook.sh" },
-      { text: "busbook  v1.4   —   menu-driven booking" },
-      { text: "" },
-      { prompt: true, text: "book  seat:17  route:DUMKA  fare:420" },
-      { text: "status: confirmed   →   record appended" },
-      { prompt: true, text: "ls ./data/" },
-      { text: "buses.txt   routes.txt   bookings.txt" },
-      { text: "" },
-      { cursor: true },
-    ],
-  },
-  tertiary: {
-    number: "03",
-    title: "AgentUPI Vault",
+       title: "AgentUPI Vault",
     oneLiner:
       "A simulated UPI vault that lets AI agents spend money within owner-defined limits. 1st Prize, Google Cloud × SGSU Hackathon.",
     details:
@@ -172,11 +151,11 @@ export const achievements = {
   intro:
     "A short record. The projects I'm proud of, the debating I still practice, and the sport I'll never stop playing.",
   timeline: [
-    { year: "2025", label: "3rd Prize — AI Crop Advisory System" },
-    { year: "2025", label: "College-level Debate Winner" },
-    { year: "2024–27", label: "Kabaddi Champion" },
-    { year: "2026", label: "Badminton Winner" },
-    { year: "2026", label: "1st Prize, Digital Campus 2.0 Hackathon (Google Cloud × SGSU), 2026" },
+      { year: "2026", label: "1st Prize, Digital Campus 2.0 Hackathon (Google Cloud × SGSU)" },
+      { year: "2026", label: "1st Prize Badminton" },
+      { year: "2026", label: "4th Place — College Debate" },
+      { year: "2025", label: "3rd Prize — AI Crop Advisory System" },
+      { year: "2025–26", label: "Kabaddi: 1st Prize (Sem 3 & 5), 2nd Prize (Sem 1)" },   
   ],
   note: "Core Committee Member — College",
 };
