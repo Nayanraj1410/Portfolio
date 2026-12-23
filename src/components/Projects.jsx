@@ -265,7 +265,7 @@ export default function Projects() {
 
             <div className="order-1 lg:order-2 lg:col-span-7">
               <Reveal delay={0.15}>
-                <TerminalPanel lines={secondary.terminal} />
+                <PipelineDiagram diagram={secondary.diagram} delay={0.25} />
               </Reveal>
             </div>
           </div>
