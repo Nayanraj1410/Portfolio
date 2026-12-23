@@ -232,7 +232,7 @@ export default function Projects() {
 
             <div className="relative z-10 flex justify-end">
               <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-mute">
-                cli · file storage · modular
+                fastapi · firestore · ai agents
               </span>
             </div>
 
