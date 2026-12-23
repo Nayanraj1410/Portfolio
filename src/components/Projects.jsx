@@ -95,9 +95,9 @@ function TerminalPanel({ lines }) {
     <div className="overflow-hidden border border-line bg-code">
       <div className="flex items-center gap-3 border-b border-ink/30 px-4 py-3">
         <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-paper/70">
-          busbook.sh
+          agent.pay · simulated UPI vault
         </span>
-        <span className="ml-auto font-mono text-[10px] text-paper/40">posix</span>
+        <span className="ml-auto font-mono text-[10px] text-paper/40">mcp · rest</span>
       </div>
       <div className="px-4 py-4 font-mono text-[12px] leading-[1.9] sm:px-5">
         {lines.map((line, i) => {
